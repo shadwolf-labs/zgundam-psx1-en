@@ -1,0 +1,31 @@
+# Original disc and test discs: never commit
+*.bin
+*.cue
+*.img
+*.iso
+/test_*/
+/release_*/
+# Anything extracted from the disc, and analysis output
+/work/
+/captures/
+# Emulator files: BIOS, memory cards, save states
+*.mcd
+*.mcr
+*.sav
+*.sstate
+__pycache__/
+# Game text (the English is in script/*.json)
+/script/*.xlsx
+# Local working notes
+/CLAUDE.md
+/CLAUDE_CODE_PROMPT.md
+/REVIEW_LOG.md
+/docs/progress.md
+/docs/PLAN.md
+# Recognised speech and working lists
+/script/parts/
+/script/*.txt
+/docs/translation_brief.md
+/tools/redux/plans/*
+!/tools/redux/plans/autoplay.lua
+!/tools/redux/plans/zdump.lua
