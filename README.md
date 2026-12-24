@@ -3,6 +3,8 @@
 An English fan translation of *Kidou Senshi Z Gundam* (機動戦士Ｚガンダム, Mobile Suit Zeta Gundam, Bandai, 1997) for the
 Sony PlayStation, by **shadwolf-labs**. Both discs are translated.
 
+**Also known as:** Mobile Suit Zeta Gundam, Kidou Senshi Z Gundam. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (23 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
